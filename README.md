@@ -42,7 +42,9 @@ Investigated aspect-based sentiment classification using 1,968 user reviews from
 ## Teaching & community
 
 - Section Leader Mentor — Stanford Code in Place
-- Teaching Assistant — FAST-NUCES
+- Teaching Assistant — National University of Computer and Emerging Sciences (FAST-NUCES)
+  - Information Security (CS3002)
+  - Fundamentals of Software Project Management (CS4003)
 
 ## GitHub activity
 
