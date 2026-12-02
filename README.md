@@ -4,7 +4,7 @@
 
 ## About me
 
-I am a data governance professional with an MS in Computer Science. My professional experience spans data quality, master data management, data integration and reporting. My research focuses on how data quality affects the reliability of machine learning models used to provide personalized recommendations.
+I am a data governance professional with an MS in Computer Science from National University of Computer and Emerging Sciences (FAST-NUCES). My professional experience spans data quality, master data management, data integration and reporting. My research focuses on how data quality affects the reliability of machine learning models used to provide personalized recommendations.
 
 ## Research interests
 
