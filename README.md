@@ -46,10 +46,7 @@ Investigated aspect-based sentiment classification using 1,968 user reviews from
 
 ## GitHub activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UmmeRubab&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UmmeRubab&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Most-used programming languages"/>
-</p>
+[View repositories](https://github.com/UmmeRubab?tab=repositories) · [View contributions](https://github.com/UmmeRubab?tab=overview)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102440,100:23638a&amp;height=100&amp;section=footer" alt="" width="100%"/>
